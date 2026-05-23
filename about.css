@@ -1,0 +1,427 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+}
+
+.estrutura-geral {
+    display: flex;
+    min-height: 100vh;
+}
+
+.barra-fixa {
+    background-color: #f0f0f0;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 43vh;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.topo-barra {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bloco-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.avatar-redondo {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.bloco-perfil h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+}
+
+.lista-menu {
+    margin-top: 45px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lista-menu a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #555;
+    display: flex;
+    justify-content: space-around;
+    height: 40px;
+}
+
+.pagina-atual a {
+    color: #000000;
+    text-decoration: underline;
+}
+
+.caixa-email {
+    text-align: center;
+    width: 100%;
+}
+
+.caixa-email h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.campo-inscricao {
+    width: 100%;
+    display: flex;
+}
+
+.campo-inscricao input {
+    width: 75%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    outline: none;
+    font-size: 13px;
+}
+
+.campo-inscricao button {
+    width: 45px;
+    border: 1px solid #e0e0e0;
+    border-left: #00000000;
+    outline: none;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.campo-inscricao button i {
+    color: #888;
+}
+
+.heroi-sobre {
+    display: flex;
+    height: 100vh;
+}
+
+.imagem-principal {
+    flex: 2.2;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/author.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.texto-lateral {
+    flex: 1;
+    background: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 60px;
+}
+
+.corpo-texto {
+    width: 100%;
+    position: relative;
+}
+
+.rotulo-boas-vindas {
+    font-size: 14px;
+    color: #888;
+    font-weight: 500;
+}
+
+.nome-decorativo {
+    position: absolute;
+    top: -60px;
+    left: -10px;
+    font-size: 95px;
+    font-weight: 800;
+    color: rgba(0, 0, 0, 0.06);
+    z-index: 0;
+}
+
+.subtitulo-sobre {
+    margin-top: 20px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    line-height: 1.3;
+    position: relative;
+    z-index: 2;
+}
+
+.corpo-texto p {
+    margin-top: 25px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #777;
+    max-width: 450px;
+}
+
+.assinatura-manuscrita {
+    margin-top: 25px;
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-size: 45px;
+    font-weight: 400;
+    color: #000;
+}
+
+.botoes-redes {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.botoes-redes a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: white;
+    border: 1px solid #e5e5e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botoes-redes a i {
+    color: #000;
+    font-size: 15px;
+    display: flex;
+    flex-direction: row;
+}
+
+.banda-estatisticas {
+    background: #222;
+    padding: 70px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+}
+
+.card-numero {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.card-numero h2 {
+    font-size: 38px;
+    font-weight: 600;
+    color: #c8a97e;
+}
+
+.card-numero p {
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.4;
+}
+
+.mural-social {
+    background: #fff;
+    padding: 90px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mural-social h2 {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 45px;
+}
+
+.faixa-fotos {
+    width: 75%;
+    display: flex;
+    justify-content: center;
+}
+
+.quadro-1 {
+    flex: 1;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg");
+}
+
+.quadro-2 {
+    flex: 1;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/image_2.jpg");
+}
+
+.quadro-3 {
+    flex: 1;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/image_3.jpg");
+}
+
+.quadro-4 {
+    flex: 1;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/image_4.jpg");
+}
+
+.quadro-5 {
+    flex: 1;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+    background-image: url("https://preview.colorlib.com/theme/louie/images/image_5.jpg");
+}
+
+.escurece-hover:hover {
+    filter: brightness(70%);
+}
+
+.rodape-site {
+    background: #222;
+    color: white;
+    padding: 90px 0 40px 0;
+}
+
+.grade-rodape {
+    width: 75%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.secao-rodape {
+    flex: 1;
+}
+
+.secao-rodape h3 {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.miniaturas-rodape {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: calc(75px * 3 + 12px * 2);
+}
+
+.mini-1 { width: 75px; height: 75px; background-size: cover; background-position: center; display: block; background-image: url("https://preview.colorlib.com/theme/louie/images/image_1.jpg"); }
+.mini-2 { width: 75px; height: 75px; background-size: cover; background-position: center; display: block; background-image: url("https://preview.colorlib.com/theme/louie/images/image_2.jpg"); }
+.mini-3 { width: 75px; height: 75px; background-size: cover; background-position: center; display: block; background-image: url("https://preview.colorlib.com/theme/louie/images/image_3.jpg"); }
+.mini-4 { width: 75px; height: 75px; background-size: cover; background-position: center; display: block; background-image: url("https://preview.colorlib.com/theme/louie/images/image_4.jpg"); }
+.mini-5 { width: 75px; height: 75px; background-size: cover; background-position: center; display: block; background-image: url("https://preview.colorlib.com/theme/louie/images/image_5.jpg"); }
+.mini-6 { width: 75px; height: 75px; background-size: cover; background-position: center; display: block; background-image: url("https://preview.colorlib.com/theme/louie/images/image_6.jpg"); }
+
+.historico-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.historico-lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 14px;
+    color: #bbb;
+}
+
+.historico-lista li span:last-child {
+    color: white;
+}
+
+.bloco-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.item-contato {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.item-contato i {
+    font-size: 14px;
+    color: white;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.item-contato p {
+    font-size: 14px;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.nota-rodape {
+    width: 75%;
+    margin: auto;
+    margin-top: 60px;
+    font-size: 13px;
+    color: #888;
+}
+
+@media (max-width: 1000px) {
+    .heroi-sobre {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .imagem-principal {
+        height: 420px;
+    }
+
+    .item-contato {
+        padding: 50px 30px;
+    }
+
+    .banda-estatisticas {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
